@@ -1,4 +1,4 @@
-V="1.0.0";WA="919820123456"
+V="1.0.1";WA="919820123456"
 P=dict(phone='<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/>',
 mail='<rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/>',
 pin='<path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0z"/><circle cx="12" cy="10" r="3"/>',
@@ -17,14 +17,14 @@ NAV=[("index","Home"),("about","About Us"),("products","Products"),("manufacturi
 PR=[("V-Belts","Classical and wedge V-belts in all standard sections."),("Timing Belts","Precision synchronous belts for exact, slip-free drives."),("Chains & Sprockets","Roller chains and matching sprockets, stock and custom."),("Pulleys","Cast iron V-groove and timing pulleys, made to order."),("Couplings","Flexible couplings that absorb shock and misalignment."),("Taper Lock Bushes","Easy-fit bushes for secure, repeatable shaft mounting.")]
 IN=["Cement","Steel & Metals","Textiles","Food Processing","Packaging","Pharma","Mining","Agriculture"]
 def head(f,t,d):
-    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{t} | S N Enterprises</title><meta name="description" content="{d}"><meta name="theme-color" content="#0b1220"><link rel="icon" href="assets/logo.svg?v={V}"><link rel="stylesheet" href="css/style.css?v={V}"></head><body>
+    return f'''<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>{t} | S N Enterprises</title><meta name="description" content="{d}"><meta name="theme-color" content="#0b1220"><link rel="icon" href="assets/logo.png?v={V}"><link rel="stylesheet" href="css/style.css?v={V}"></head><body>
 <div class="top"><div class="w"><div class="l"><span>{ic("pin")}Koparkhairane - Navi Mumbai</span><a href="tel:+919820123456">{ic("phone")}+91 98201 23456</a><a href="mailto:sales@snenterprises.co.in">{ic("mail")}sales@snenterprises.co.in</a></div><span class="tag">Industrial Power Transmission Product Manufacturer &amp; Dealer</span></div></div>
-<header><div class="w"><a class="logo" href="index.html"><img src="assets/logo.svg?v={V}" alt="S N Enterprises logo" width="52" height="52"><span><b>S N Enterprises</b><small>Industrial Power Transmission Products</small></span></a>
+<header><div class="w"><a class="logo" href="index.html"><img src="assets/logo.png?v={V}" alt="S N Enterprises logo" width="79" height="60"><span><b>S N Enterprises</b><small>Industrial Power Transmission Products</small></span></a>
 <nav id="nav">{"".join(f'<a href="{k}.html"{" class=on" if k==f else ""}>{n}</a>' for k,n in NAV)}</nav><a class="btn q" href="contact.html">{ic("phone")}Get a Quote</a><button class="mb" aria-label="Menu" aria-expanded="false">{ic("menu")}</button></div></header>
 '''
 def foot():
     return f'''<section class="band"><div class="w"><h2>Need a custom drive component?</h2><a class="btn" href="contact.html">Request a Quote {ic("arrow")}</a></div></section>
-<footer><div class="w fg"><div><a class="logo" href="index.html"><img src="assets/logo.svg?v={V}" alt="S N Enterprises logo" width="52" height="52"><span><b>S N Enterprises</b></span></a><p style="margin-top:14px">Manufacturer &amp; dealer of industrial power transmission products, serving industries across India.</p></div>
+<footer><div class="w fg"><div><a class="logo" href="index.html"><img src="assets/logo.png?v={V}" alt="S N Enterprises logo" width="79" height="60"><span><b>S N Enterprises</b></span></a><p style="margin-top:14px">Manufacturer &amp; dealer of industrial power transmission products, serving industries across India.</p></div>
 <div><h3>Quick Links</h3><ul>{"".join(f'<li><a href="{k}.html">{n}</a></li>' for k,n in NAV)}</ul></div>
 <div><h3>Products</h3><ul>{"".join(f'<li><a href="products.html">{n}</a></li>' for n,_ in PR)}</ul></div>
 <div><h3>Contact</h3><ul><li>Koparkhairane, Navi Mumbai</li><li><a href="tel:+919820123456">+91 98201 23456</a></li><li><a href="mailto:sales@snenterprises.co.in">sales@snenterprises.co.in</a></li></ul></div></div>
